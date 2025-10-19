@@ -1,5 +1,4 @@
 from collections import Counter
-import json
 import random
 
 with open("train/output_merge.txt") as f:
@@ -18,8 +17,8 @@ for _ in range(n):
 
     possibilities = [knowledge[i + 1] for i in indicies]
     count = Counter(possibilities).most_common(len(possibilities))
-    res = count[0][0]
-    print(random.choice(possibilities), end=' ')
+    res = random.choice(possibilities)
+    print(res, end=' ')
 
     prompt = res
 
